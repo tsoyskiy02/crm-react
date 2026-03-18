@@ -1,0 +1,145 @@
+{
+  "clients": [
+    {
+      "id": 1,
+      "name": "John Smith",
+      "email": "john@example.com",
+      "phone": "+1 555 123 456",
+      "company": "Google"
+    },
+    {
+      "id": 2,
+      "name": "Anna Brown",
+      "email": "anna@example.com",
+      "phone": "+1 555 888 111",
+      "company": "Amazon"
+    },
+    {
+      "id": 3,
+      "name": "Michael Lee",
+      "email": "michael@example.com",
+      "phone": "+1 555 444 777",
+      "company": "Microsoft"
+    },
+    {
+      "id": 4,
+      "name": "David Wilson",
+      "email": "david@apple.com",
+      "phone": "+1 555 222 333",
+      "company": "Apple"
+    },
+    {
+      "id": 5,
+      "name": "Emma Davis",
+      "email": "emma@meta.com",
+      "phone": "+1 555 999 000",
+      "company": "Meta"
+    },
+    {
+      "id": 6,
+      "name": "James Taylor",
+      "email": "james@netflix.com",
+      "phone": "+1 555 101 202",
+      "company": "Netflix"
+    },
+    {
+      "id": 7,
+      "name": "Olivia Anderson",
+      "email": "olivia@spotify.com",
+      "phone": "+1 555 303 404",
+      "company": "Spotify"
+    },
+    {
+      "id": 8,
+      "name": "Daniel Thomas",
+      "email": "daniel@uber.com",
+      "phone": "+1 555 505 606",
+      "company": "Uber"
+    },
+    {
+      "id": 9,
+      "name": "Sophia Martinez",
+      "email": "sophia@airbnb.com",
+      "phone": "+1 555 707 808",
+      "company": "Airbnb"
+    },
+    {
+      "id": 10,
+      "name": "Liam Garcia",
+      "email": "liam@tesla.com",
+      "phone": "+1 555 909 010",
+      "company": "Tesla"
+    },
+    {
+      "id": 11,
+      "name": "Noah Rodriguez",
+      "email": "noah@intel.com",
+      "phone": "+1 555 111 222",
+      "company": "Intel"
+    },
+    {
+      "id": 12,
+      "name": "Isabella Hernandez",
+      "email": "isabella@oracle.com",
+      "phone": "+1 555 333 444",
+      "company": "Oracle"
+    },
+    {
+      "id": 13,
+      "name": "Ethan Clark",
+      "email": "ethan@salesforce.com",
+      "phone": "+1 555 555 666",
+      "company": "Salesforce"
+    },
+    {
+      "id": 14,
+      "name": "Mia Lewis",
+      "email": "mia@adobe.com",
+      "phone": "+1 555 777 888",
+      "company": "Adobe"
+    },
+    {
+      "id": 15,
+      "name": "Lucas Walker",
+      "email": "lucas@ibm.com",
+      "phone": "+1 555 999 111",
+      "company": "IBM"
+    },
+    {
+      "id": 16,
+      "name": "Charlotte Hall",
+      "email": "charlotte@hp.com",
+      "phone": "+1 555 222 111",
+      "company": "HP"
+    },
+    {
+      "id": 17,
+      "name": "Benjamin Allen",
+      "email": "benjamin@dell.com",
+      "phone": "+1 555 333 222",
+      "company": "Dell"
+    },
+    {
+      "id": 18,
+      "name": "Amelia Young",
+      "email": "amelia@zoom.com",
+      "phone": "+1 555 444 333",
+      "company": "Zoom"
+    },
+    {
+      "id": 19,
+      "name": "Henry King",
+      "email": "henry@slack.com",
+      "phone": "+1 555 555 444",
+      "company": "Slack"
+    },
+    {
+      "id": 20,
+      "name": "Harper Scott",
+      "email": "harper@notion.com",
+      "phone": "+1 555 666 555",
+      "company": "Notion"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
